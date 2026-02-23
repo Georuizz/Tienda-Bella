@@ -1,0 +1,307 @@
+body{
+  margin:0;
+  background:#e6d8d8;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  font-family:'Poppins',sans-serif;
+}
+
+.phone{
+  width:360px;
+  height:720px;
+  background:#f7f7f7;
+  border-radius:35px;
+  overflow-y:auto;     /* SOLO vertical */
+  overflow-x:hidden;   /* bloquea horizontal */
+  box-shadow:0 25px 50px rgba(0,0,0,0.25);
+  position:relative;
+}
+
+/* HEADER */
+.header{
+  background:linear-gradient(135deg,#f4a024,#ffb84d);
+  padding:20px 20px 60px 20px;  /* BAJAMOS el padding de arriba */
+  color:rgb(0, 0, 0);
+  border-bottom-left-radius:80px;
+  position:relative;
+}
+
+
+
+.header h2{
+  margin-bottom:20px;
+}
+
+.header p{
+  margin-top:5px;
+}
+
+
+.header-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.cart-icon{
+  position:absolute;
+  top:25px;
+  right:20px;
+  font-size:20px;
+  cursor:pointer;
+}
+
+.cart-count{
+  position:absolute;
+  top:-6px;
+  right:-8px;
+  background:red;
+  color:white;
+  font-size:10px;
+  width:16px;
+  height:16px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* PORTADA */
+.promo{
+  background:white;
+  margin:40px 20px 20px 20px;  /* 🔥 más abajo */
+  padding:20px;
+  border-radius:15px;
+  box-shadow:0 8px 18px rgba(0,0,0,0.1);
+}
+
+.header h2{
+  margin-top:0px;
+}
+
+.promo h3{
+  margin:0 0 10px 0;
+  color:#f4a024;
+}
+
+.button{
+  background:#f4a024;
+  color:white;
+  border:none;
+  padding:10px;
+  border-radius:20px;
+  cursor:pointer;
+  width:100%;
+  margin-top:10px;
+}
+
+.button-black{
+  background:black;
+}
+
+/* FORMULARIOS */
+.input{
+  width:100%;
+  padding:10px;
+  border-radius:20px;
+  border:1px solid #ccc;
+  margin-bottom:12px;
+  font-size:14px;
+}
+
+/* BUSCADOR */
+.search{
+  margin:10px 20px;
+  background:white;
+  border-radius:20px;
+  padding:8px 15px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+.search input{
+  border:none;
+  outline:none;
+  width:100%;
+}
+
+/* CATEGORIAS */
+.categories{
+  display:flex;
+  gap:8px;
+  overflow-x:auto;
+  padding:0 15px 10px 15px;
+}
+
+.cat{
+  background:black;
+  color:white;
+  padding:6px 14px;
+  border-radius:20px;
+  font-size:12px;
+  cursor:pointer;
+}
+
+/* PRODUCTOS */
+.products{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+  padding:0 15px 100px 15px;
+}
+
+.card{
+  background:white;
+  border-radius:20px;
+  padding:12px;
+  box-shadow:0 6px 15px rgba(0,0,0,0.08);
+  font-size:13px;
+}
+
+.price{
+  color:#f4a024;
+  font-weight:600;
+}
+
+.qty{
+  display:flex;
+  gap:6px;
+  align-items:center;
+}
+
+.qty button{
+  width:24px;
+  height:24px;
+  border:none;
+  border-radius:50%;
+  background:#f4a024;
+  color:white;
+  cursor:pointer;
+}
+
+.bottom-btn{
+  margin:20px;
+  width:calc(100% - 40px);
+  background:#f4a024;
+  color:white;
+  padding:15px;
+  border-radius:25px;
+  text-align:center;
+  font-weight:700;
+  cursor:pointer;
+}
+
+.home{
+  position:relative;
+  min-height:720px;
+  overflow:hidden;
+}
+
+.home::after{
+  content:"";
+  position:absolute;
+  bottom:0;
+  right:0;            /* 👈 IMPORTANTE */
+  width:100%;
+  height:150px;
+  background:linear-gradient(25deg,#f4a024,#ffb84d);
+
+  border-top-right-radius:70px;   /* 👈 curva derecha */
+  border-top-left-radius:1px;
+
+  z-index:0;
+}
+
+.home > *{
+  position:relative;
+  z-index:2;
+}
+
+.redes{
+  position:absolute;
+
+  /* 🔥 CONTROL TOTAL */
+  bottom:5px;   /* subir o bajar */
+  left:15px;     /* mover a la izquierda */
+  /* right:20px;  si lo quieres a la derecha */
+
+  width:auto;
+  text-align:left;
+  z-index:5;
+}
+
+.redes p{
+  margin-bottom:10px;
+  font-weight:600;
+}
+
+.social-icons{
+  display:flex;
+  flex-direction:column; /* vertical */
+  gap:8px;
+}
+
+.social-icons a{
+  text-decoration:none;
+  color:black;
+  font-size:14px;
+  font-weight:500;
+  background:white;
+  padding:6px 12px;
+  border-radius:15px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.social-icons a:hover{
+  background:#f4a024;
+  color:white;
+}
+
+.portada-bg{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(135deg,#fff5e6,#ffe0b3);
+}
+
+/* Emojis flotando */
+.portada-bg{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(135deg,#faf9f7,#f7f6f6);
+}
+
+.portada-bg{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(135deg,#ffffff,#fcfcfc);
+}
+
+/* Contenedor de frutas */
+.falling-fruits{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  z-index:1;
+}
+
+/* Cada fruta */
+.fruit{
+  position:absolute;
+  font-size:28px;
+  animation:fall linear infinite;
+  opacity:0.3;
+}
+
+/* Animación */
+@keyframes fall{
+  0%{
+    transform:translateY(-100px);
+  }
+  100%{
+    transform:translateY(800px);
+  }
+}
